@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /v2.html
+Disallow: /v3.html
+
+Sitemap: https://elmobiblioteche.com/sitemap.xml
